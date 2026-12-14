@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "com.playwire.unity": {
-      "version": "https://github.com/intergi/playwire-unity-package.git#13.3.0-alpha.2",
+      "version": "https://github.com/intergi/playwire-unity-package.git#13.3.0",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "84bbc0a57cc213dcf4a442e6c0297670e1ed081b"
+      "hash": "9588a10b92028d4d3707ae0bed2e05389a51f9b9"
     },
     "com.unity.burst": {
       "version": "1.8.28",
